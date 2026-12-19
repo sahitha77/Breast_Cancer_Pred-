@@ -43,11 +43,6 @@ st.write(
     "A Machine Learning application using "
     "Logistic Regression to classify tumor measurements."
 )
-"""
-st.info(
-    "Educational demonstration only. "
-    "This application is not a medical diagnostic tool."
-)"""
 
 # --------------------------------------------------
 # Step 4: Collect User Inputs
@@ -159,21 +154,3 @@ if st.button("Predict Tumor Status", type="primary"):
         "not clinical certainty."
     )
 
-
-"""
-# --------------------------------------------------
-# Step 7: Model Information
-# --------------------------------------------------
-
-st.divider()
-
-st.write("**Machine Learning Algorithm:** Logistic Regression")
-
-st.write("**Feature Scaling:** StandardScaler")
-
-st.write("**Dataset:** Wisconsin Breast Cancer Dataset")
-
-st.write("**Number of Features:** 30")
-
-st.write("**Prediction Classes:** Malignant / Benign")
-"""
